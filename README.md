@@ -41,17 +41,18 @@ Here are some ideas to get you started:
 
 ### WT Technology Korea Field Application Engineer (26.09 ~)
 - Automotive MCU FAE 업무
-    - NXP 제품군 Application Design 지원
-    - NXP MCU 기술지원 (S32K3xx)
-
+    - Automotive Application Design Support
+    - NXP MCU STD SW Support (RTD/MCAL, PMIC, etc..)
+    - Renesas MCU SW Support
+      
 ### Quest-Global Korea AUTOSAR Automotive S/W Researcher (25.12 ~ 26.08)
 - EV HPCU H/W 검증용 S/W 구현 (25.12 ~ )
     - MCU : Infineon TC387(Ctrl Board) , S32K144(Gate Board)
     - CANoe Test 환경구축
-    - EEPROM 제어
-    - 3상 모터 인버터 PWM 제어
-    - PWM Input Capture (온도 측정)
-    - CAN Test 어플리케이션 구현
+    - EEPROM Driver 구현
+    - 3상 모터 인버터 PWM Control Logic 구현
+    - PWM Input Capture Logic 구현
+    - CAN Test Automation Application 구현
 
 ### RTES(Real-Time Embedded System) Lab (25.09 ~ 25.11)
 - Embedded S/W Researcher
