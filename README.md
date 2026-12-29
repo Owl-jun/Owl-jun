@@ -47,7 +47,7 @@ Here are some ideas to get you started:
       
 ### Quest-Global Korea AUTOSAR Automotive S/W Researcher (25.12 ~ 26.08)
 - EV HPCU H/W 검증용 S/W 구현 (25.12 ~ )
-    - MCU : Infineon TC387(Ctrl Board) , S32K144(Gate Board)
+    - I사&N사 MCU    
     - CANoe Test 환경구축
     - EEPROM Driver 구현
     - 3상 모터 인버터 PWM Control Logic 구현
